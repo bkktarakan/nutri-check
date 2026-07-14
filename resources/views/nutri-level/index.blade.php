@@ -36,6 +36,10 @@
                     <div class="step-dot" data-step="4"><span>4</span></div>
                 </div>
 
+                <p style="font-size: 0.85rem; color: #6b7280; text-align: center; margin-top: 15px; margin-bottom: 25px; padding: 0 15px; line-height: 1.4;">
+                    Kandungan gula, garam (natrium), dan lemak jenuh yang menjadi dasar penetapan kategori Nutri-Level merupakan kandungan zat gizi dalam minuman siap saji yang dinyatakan per 100 ml.
+                </p>
+
                 <!-- Step 1: Pemanis -->
                 <div class="step active" id="step1">
                     <div class="card">
@@ -186,6 +190,10 @@
                     </div>
 
                     <div class="result-detail" id="result-detail"></div>
+
+                    <p style="font-size: 0.85rem; color: #6b7280; text-align: center; margin-top: 25px; margin-bottom: 20px; padding: 0 15px; line-height: 1.4;">
+                        *Hasil Nutri-Level yang ditetapkan berdasarkan perhitungan kandungan gula, garam (natrium), dan lemak jenuh pada kalkulator ini menjadi tanggung jawab pelaku usaha.
+                    </p>
 
                     <div class="result-actions">
                         <button class="btn btn-primary" onclick="downloadLabel()">
